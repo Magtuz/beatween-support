@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beatween Support</title>
+  <meta name="description" content="Help and contact for Beatween, a music timeline party game by Alcedo Studio." />
+  <meta name="theme-color" content="#1E9BE3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #1E9BE3;
+      --navy: #0B3558;
+      --tile: #0A5A8F;
+      --button: #0E6FB8;
+      --muted: #BFE3F8;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 2.5rem 1rem 3rem;
+      background: var(--bg);
+      color: var(--navy);
+      font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .wrap { max-width: 760px; margin: 0 auto; }
+
+    header { text-align: center; color: var(--white); margin-bottom: 1.75rem; }
+
+    .wordmark {
+      display: inline-block;
+      font-family: "Fredoka", "Nunito", sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.18em;
+      background: var(--white);
+      color: var(--bg);
+      padding: 0.35rem 1rem;
+      border-radius: 20px;
+      box-shadow: 0 4px 0 var(--muted);
+    }
+
+    header h1 {
+      font-family: "Fredoka", "Nunito", sans-serif;
+      font-weight: 700;
+      font-size: 2.4rem;
+      line-height: 1.15;
+      margin: 1rem 0 0.25rem;
+    }
+
+    header p { margin: 0; color: var(--muted); font-weight: 700; }
+
+    .card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 2rem 1.75rem;
+      box-shadow: 0 6px 0 var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-family: "Fredoka", "Nunito", sans-serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      margin: 0 0 0.5rem;
+    }
+
+    a { color: var(--button); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .contact {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 6px 0 #061E33;
+    }
+
+    .contact a.email {
+      display: inline-block;
+      margin: 0.5rem 0 0.75rem;
+      background: var(--white);
+      color: var(--bg);
+      font-family: "Fredoka", "Nunito", sans-serif;
+      font-size: 1.15rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 16px;
+      box-shadow: 0 6px 0 var(--muted);
+      word-break: break-all;
+    }
+
+    .contact a.email:hover { text-decoration: none; }
+    .contact p { margin: 0.4rem 0; }
+    .contact .hint { color: var(--muted); font-size: 0.95rem; }
+
+    details {
+      border-top: 1px solid #DCEFFB;
+      padding: 0.8rem 0;
+    }
+
+    details:last-of-type { border-bottom: 1px solid #DCEFFB; }
+
+    summary {
+      cursor: pointer;
+      font-weight: 800;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--bg); font-family: "Fredoka", sans-serif; font-size: 1.3rem; line-height: 1; }
+    details[open] summary::after { content: "–"; }
+
+    details p, details ul { margin: 0.5rem 0 0; }
+    details ul { padding-left: 1.25rem; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    footer a { color: var(--white); }
+
+    @media (max-width: 480px) {
+      body { padding-top: 1.5rem; }
+      header h1 { font-size: 1.9rem; }
+      .card { padding: 1.5rem 1.15rem; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="wordmark">BEATWEEN</span>
+      <h1>Support</h1>
+      <p>Hear the hit. Place it in time.</p>
+    </header>
+
+    <section class="card contact">
+      <h2>Contact us</h2>
+      <p>Thank you for playing <strong>Beatween</strong>! If you run into a problem or have feedback, write to us:</p>
+      <a class="email" href="mailto:alcedostudio@gmail.com?subject=Beatween%20support">alcedostudio@gmail.com</a>
+      <p class="hint">To help us fix things faster, please include your device model, OS version and the app version (Settings → Version).</p>
+      <p class="hint">We aim to respond within 1–2 business days.</p>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+
+      <details>
+        <summary>I can’t hear the songs</summary>
+        <p>Beatween plays songs at your phone’s <strong>media volume</strong>. Turn the volume up with the side buttons while the app is open. If the media volume is at zero, the app shows a reminder when you start a game. The silent/ring switch doesn’t affect music.</p>
+      </details>
+
+      <details>
+        <summary>Songs don’t load</summary>
+        <p>Beatween streams song previews from Apple (iTunes / Apple Music), so it needs an internet connection. Check Wi-Fi or mobile data and try again. If you picked only a few decades in Settings, try selecting more.</p>
+      </details>
+
+      <details>
+        <summary>How do I play?</summary>
+        <ul>
+          <li>A mystery song plays. You don’t see the title or year.</li>
+          <li>Place it on your timeline: before, between or after your tapes, ordered by release year. Then tap <strong>Lock in</strong>.</li>
+          <li>Right guess: the tape stays. Songs from the same year count either way. Wrong guess: the tape is discarded (in Solo you lose a heart).</li>
+          <li>The first to collect the target number of tapes (10 by default; 5, 10 or 15 in Settings) wins.</li>
+          <li>Each player has 2 skips per game to pass on a song without penalty.</li>
+        </ul>
+        <p>You can also find these rules in the app under <strong>?</strong> → How to play.</p>
+      </details>
+
+      <details>
+        <summary>Can I listen to the full song?</summary>
+        <p>In the game you hear a short preview of up to 30 seconds. To hear the whole track, tap the song’s link. It opens in Apple Music or iTunes.</p>
+      </details>
+
+      <details>
+        <summary>How does Pass &amp; Play work?</summary>
+        <p>2–6 players share one phone. Add players on the setup screen, then pass the phone when the app asks. The next player’s board stays hidden until they tap their name.</p>
+      </details>
+
+      <details>
+        <summary>How do I reset my stats and best scores?</summary>
+        <p>Open <strong>Settings → Reset stats &amp; best scores</strong> and confirm. This can’t be undone.</p>
+      </details>
+
+      <details>
+        <summary>Do I need an account? What data do you collect?</summary>
+        <p>No account is needed. Your settings and scores stay on your device. Read the details in our <a href="https://magtuz.github.io/beatween-privacy-policy/">Privacy Policy</a>.</p>
+      </details>
+
+      <p style="margin-top:1.25rem">— The Beatween Team</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Alcedo Studio · <a href="https://magtuz.github.io/beatween-privacy-policy/">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
